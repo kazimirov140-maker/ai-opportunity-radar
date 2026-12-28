@@ -41,3 +41,7 @@ Optional Telegram digest: set `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` as env
 ## Author
 
 Oleksii Kazymyrov, AI Automation Specialist. I build the same kind of pipelines for clients: collect data from many sources, clean and score it, and send only what matters to Telegram, Sheets or a CRM.
+
+## Bonus: n8n workflow template
+
+`n8n/ai_lead_intake.json` is an importable n8n workflow: a form or email lead is cleaned and given a dedupe key, an AI agent classifies it and drafts a reply as strict JSON, rules route spam and urgent leads, the owner approves the reply in Telegram, and the lead is upserted to Google Sheets. Import it in n8n (Workflows → Import from file) and add your own OpenAI, Telegram and Google credentials.

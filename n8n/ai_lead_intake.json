@@ -1,0 +1,92 @@
+{
+  "name": "AI lead intake: classify, route, approve",
+  "nodes": [
+    {
+      "parameters": { "httpMethod": "POST", "path": "lead-intake", "options": {} },
+      "id": "a1", "name": "New lead (form or email)", "type": "n8n-nodes-base.webhook", "typeVersion": 2,
+      "position": [0, 300], "webhookId": "5d2f0f5e-lead-intake"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Normalise fields and build a dedupe key so the same lead is never processed twice\nconst out = [];\nfor (const item of $input.all()) {\n  const b = item.json.body ?? item.json;\n  const email = String(b.email || '').trim().toLowerCase();\n  const phone = String(b.phone || '').replace(/\\D/g, '');\n  out.push({ json: {\n    name: String(b.name || '').trim(),\n    email, phone,\n    message: String(b.message || '').trim().slice(0, 2000),\n    source: b.source || 'website',\n    dedupe_key: email || phone,\n    received_at: new Date().toISOString()\n  }});\n}\nreturn out;"
+      },
+      "id": "a2", "name": "Clean and build dedupe key", "type": "n8n-nodes-base.code", "typeVersion": 2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Lead message: {{ $json.message }}\n\nReturn JSON with: intent (quote | support | spam | other), urgency (low | normal | high), summary (one sentence), suggested_reply (short, polite, no prices).",
+        "hasOutputParser": true,
+        "options": { "systemMessage": "You classify incoming leads for a small service business. Never invent prices or promises." }
+      },
+      "id": "a3", "name": "AI agent: classify and draft reply", "type": "@n8n/n8n-nodes-langchain.agent", "typeVersion": 1.7,
+      "position": [500, 300]
+    },
+    {
+      "parameters": { "model": { "__rl": true, "value": "gpt-4o-mini", "mode": "list" }, "options": { "temperature": 0.2 } },
+      "id": "a4", "name": "Chat model", "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi", "typeVersion": 1.2,
+      "position": [440, 520]
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{\n  \"intent\": \"quote\",\n  \"urgency\": \"normal\",\n  \"summary\": \"Wants a deep clean of a 3 bedroom house next Friday\",\n  \"suggested_reply\": \"Thank you! A manager will call you today to confirm the details.\"\n}"
+      },
+      "id": "a5", "name": "Strict JSON output", "type": "@n8n/n8n-nodes-langchain.outputParserStructured", "typeVersion": 1.2,
+      "position": [640, 520]
+    },
+    {
+      "parameters": {
+        "rules": { "values": [
+          { "conditions": { "options": { "caseSensitive": false, "typeValidation": "loose" }, "conditions": [ { "leftValue": "={{ $json.output.intent }}", "rightValue": "spam", "operator": { "type": "string", "operation": "equals" } } ], "combinator": "and" }, "renameOutput": true, "outputKey": "Spam" },
+          { "conditions": { "options": { "caseSensitive": false, "typeValidation": "loose" }, "conditions": [ { "leftValue": "={{ $json.output.urgency }}", "rightValue": "high", "operator": { "type": "string", "operation": "equals" } } ], "combinator": "and" }, "renameOutput": true, "outputKey": "Urgent" }
+        ] },
+        "options": { "fallbackOutput": "extra", "renameFallbackOutput": "Normal" }
+      },
+      "id": "a6", "name": "Route by rules", "type": "n8n-nodes-base.switch", "typeVersion": 3.2,
+      "position": [860, 300]
+    },
+    {
+      "parameters": {},
+      "id": "a7", "name": "Drop spam", "type": "n8n-nodes-base.noOp", "typeVersion": 1,
+      "position": [1100, 120]
+    },
+    {
+      "parameters": {
+        "operation": "sendAndWait",
+        "chatId": "={{ $env.TELEGRAM_CHAT_ID }}",
+        "message": "=New lead: {{ $('Clean and build dedupe key').item.json.name }}\n{{ $json.output.summary }}\n\nDraft reply:\n{{ $json.output.suggested_reply }}",
+        "approvalOptions": { "values": { "approvalType": "double" } },
+        "options": {}
+      },
+      "id": "a8", "name": "Ask owner to approve (Telegram)", "type": "n8n-nodes-base.telegram", "typeVersion": 1.2,
+      "position": [1100, 300]
+    },
+    {
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "documentId": { "__rl": true, "value": "LEADS_SHEET_ID", "mode": "id" },
+        "sheetName": { "__rl": true, "value": "Leads", "mode": "name" },
+        "columns": { "mappingMode": "autoMapInputData", "value": {}, "matchingColumns": ["dedupe_key"] },
+        "options": {}
+      },
+      "id": "a9", "name": "Save lead (Google Sheets, upsert)", "type": "n8n-nodes-base.googleSheets", "typeVersion": 4.5,
+      "position": [1340, 400]
+    }
+  ],
+  "connections": {
+    "New lead (form or email)": { "main": [[{ "node": "Clean and build dedupe key", "type": "main", "index": 0 }]] },
+    "Clean and build dedupe key": { "main": [[{ "node": "AI agent: classify and draft reply", "type": "main", "index": 0 }]] },
+    "Chat model": { "ai_languageModel": [[{ "node": "AI agent: classify and draft reply", "type": "ai_languageModel", "index": 0 }]] },
+    "Strict JSON output": { "ai_outputParser": [[{ "node": "AI agent: classify and draft reply", "type": "ai_outputParser", "index": 0 }]] },
+    "AI agent: classify and draft reply": { "main": [[{ "node": "Route by rules", "type": "main", "index": 0 }]] },
+    "Route by rules": { "main": [
+      [{ "node": "Drop spam", "type": "main", "index": 0 }],
+      [{ "node": "Ask owner to approve (Telegram)", "type": "main", "index": 0 }],
+      [{ "node": "Ask owner to approve (Telegram)", "type": "main", "index": 0 }, { "node": "Save lead (Google Sheets, upsert)", "type": "main", "index": 0 }]
+    ] },
+    "Ask owner to approve (Telegram)": { "main": [[{ "node": "Save lead (Google Sheets, upsert)", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" },
+  "pinData": {}
+}
