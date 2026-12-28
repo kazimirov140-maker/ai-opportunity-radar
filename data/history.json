@@ -1,6 +1,67 @@
 {
- "updated": "2026-12-28T11:26:36.998533+00:00",
+ "updated": "2026-12-28T13:08:33.460916+00:00",
  "items": [
+  {
+   "source": "Freelancer.com",
+   "source_id": "40886987",
+   "title": "UGC Creator for SaaS Videos",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/video-editing/UGC-Creator-for-SaaS-Videos",
+   "published": "2026-12-28T12:55:25+00:00",
+   "tags": [
+    "Video Services",
+    "Business Plans",
+    "Prezi",
+    "Video Production",
+    "Video Editing",
+    "Content Creation",
+    "Video Ads",
+    "Video Conferencing"
+   ],
+   "budget": "600-1500 INR",
+   "bids": 10,
+   "score": 6,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "workflow automation"
+   ],
+   "fp": "82d26a653895a972",
+   "first_seen": "2026-12-28T13:08:33.460916+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40886912",
+   "title": "Claude Code & Codex Agentic Setup",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-agent-swarms/Claude-Code-Codex-Agentic-Setup",
+   "published": "2026-12-28T11:50:00+00:00",
+   "tags": [
+    "Docker",
+    "AI Chatbot Development",
+    "AI Model Integration",
+    "AI Development",
+    "AI Agent Swarms",
+    "Claude Code",
+    "AI Integration",
+    "AI Automation",
+    "AI Workflow Automation"
+   ],
+   "budget": "25-50 USD /hr",
+   "bids": 117,
+   "score": 27,
+   "category": "AI agents & LLM",
+   "matched": [
+    "agentic",
+    "ai agent",
+    "automation",
+    "chatbot",
+    "claude",
+    "workflow automation"
+   ],
+   "fp": "3e77862eb8b24e82",
+   "first_seen": "2026-12-28T13:08:33.460916+00:00"
+  },
   {
    "source": "Freelancer.com",
    "source_id": "40885615",
@@ -1592,6 +1653,14 @@
    "dup_cross": 104,
    "low_score": 224,
    "new": 54
+  },
+  {
+   "at": "2026-12-28T13:08:33.460916+00:00",
+   "raw": 382,
+   "dup_id": 81,
+   "dup_cross": 76,
+   "low_score": 223,
+   "new": 2
   }
  ]
 }
