@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Automation Demand Radar</title>
+<meta name="description" content="Live daily radar of AI automation projects and jobs: n8n, AI agents, chatbots and scraping. Collected, deduplicated and scored automatically.">
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#14181f; --muted:#5b6472; --line:#e3e6eb;
+          --c1:#2f6fed; --c2:#7a4cf0; --c3:#0f9d76; --c4:#d9822b; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  .wrap { max-width:1120px; margin:0 auto; padding:32px 20px 60px; }
+  header h1 { font-size:30px; margin:0 0 6px; letter-spacing:-.02em; }
+  header p { margin:0; color:var(--muted); }
+  .live { display:inline-flex; align-items:center; gap:8px; margin-top:14px; padding:6px 12px; border-radius:999px; background:#e8f5ef; color:#0b6b4f; font-weight:600; font-size:13px; }
+  .live i { width:8px; height:8px; border-radius:50%; background:#12a26f; box-shadow:0 0 0 4px #12a26f33; }
+  .live.stale { background:#fff4e5; color:#8a4b00; } .live.stale i { background:#e08a00; box-shadow:0 0 0 4px #e08a0033; }
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:26px 0; }
+  .kpi { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; cursor:pointer; transition:border-color .15s; }
+  .kpi:hover, .kpi.on { border-color:var(--ink); }
+  .kpi b { display:block; font-size:30px; line-height:1.1; font-variant-numeric:tabular-nums; }
+  .kpi span { color:var(--muted); font-size:13px; }
+  .kpi .bar { height:4px; border-radius:2px; margin-top:12px; background:var(--line); overflow:hidden; }
+  .kpi .bar div { height:100%; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; margin-bottom:18px; }
+  .panel h2 { font-size:16px; margin:0 0 12px; }
+  .funnel { display:flex; gap:10px; flex-wrap:wrap; align-items:center; font-variant-numeric:tabular-nums; }
+  .step { background:var(--bg); border-radius:8px; padding:8px 12px; }
+  .step b { font-size:18px; margin-right:6px; }
+  .arrow { color:var(--muted); }
+  .tools { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:12px; }
+  input[type=search] { flex:1; min-width:220px; padding:9px 12px; border:1px solid var(--line); border-radius:8px; font:inherit; }
+  table { width:100%; border-collapse:collapse; }
+  th, td { text-align:left; padding:10px 8px; border-top:1px solid var(--line); vertical-align:top; }
+  th { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); border-top:none; }
+  td a { color:var(--ink); font-weight:600; text-decoration:none; } td a:hover { text-decoration:underline; }
+  .tag { display:inline-block; font-size:12px; padding:1px 7px; border-radius:999px; background:var(--bg); color:var(--muted); margin:2px 4px 0 0; }
+  .cat { font-size:12px; font-weight:600; white-space:nowrap; }
+  .score { font-weight:700; font-variant-numeric:tabular-nums; }
+  .muted { color:var(--muted); font-size:13px; }
+  footer { margin-top:28px; color:var(--muted); font-size:13px; }
+  footer a { color:inherit; }
+  @media (max-width:760px) { .grid { grid-template-columns:repeat(2,1fr); } .hide-m { display:none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>AI Automation Demand Radar</h1>
+    <p>New projects and jobs for n8n automation, AI agents, chatbots and scraping. Collected from public sources every day, deduplicated and scored with transparent rules.</p>
+    <div class="live" id="live"><i></i><span id="updated">Loading…</span></div>
+  </header>
+
+  <div class="grid" id="kpis"></div>
+
+  <div class="panel">
+    <h2>Last run</h2>
+    <div class="funnel" id="funnel"></div>
+    <p class="muted" style="margin:10px 0 0">Duplicates are removed by source ID and by a fingerprint of company and title, so a project posted on two boards counts once. Items below the rule score threshold are dropped before anything is stored.</p>
+  </div>
+
+  <div class="panel">
+    <h2>Newest relevant items <span class="muted" id="count"></span></h2>
+    <div class="tools"><input type="search" id="q" placeholder="Filter by keyword, e.g. n8n, whatsapp, claude"></div>
+    <table>
+      <thead><tr><th>Score</th><th>Project or job</th><th class="hide-m">Category</th><th class="hide-m">Budget</th><th class="hide-m">Seen</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <footer>
+    Sources: <a href="https://www.freelancer.com">Freelancer.com</a>, <a href="https://remotive.com">Remotive</a>, <a href="https://remoteok.com">Remote OK</a>, <a href="https://himalayas.app">Himalayas</a>, <a href="https://weworkremotely.com">We Work Remotely</a>. Public APIs and RSS feeds only, fetched once a day.<br>
+    Built and maintained by Oleksii Kazymyrov, AI Automation Specialist · <a href="https://github.com/kazimirov140-maker/ai-opportunity-radar">Source code</a>
+  </footer>
+</div>
+<script>
+const COLORS = {"Workflow automation":"var(--c1)","AI agents & LLM":"var(--c2)","Chatbots & voice":"var(--c3)","Scraping & data":"var(--c4)"};
+let DATA = null, CAT = null;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function ago(iso) {
+  const h = (Date.now() - new Date(iso)) / 36e5;
+  if (h < 1) return Math.max(1, Math.round(h * 60)) + " min ago";
+  if (h < 48) return Math.round(h) + " h ago";
+  return Math.round(h / 24) + " days ago";
+}
+function render() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const items = DATA.items.filter(i => (!CAT || i.category === CAT) &&
+    (!q || (i.title + " " + (i.matched || []).join(" ") + " " + (i.tags || []).join(" ")).toLowerCase().includes(q)));
+  document.getElementById("count").textContent = `· ${items.length} shown`;
+  document.getElementById("rows").innerHTML = items.slice(0, 120).map(i => `
+    <tr>
+      <td class="score">${i.score}</td>
+      <td><a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>
+          <div class="muted">${esc(i.source)}${i.company ? " · " + esc(i.company) : ""}${i.bids != null ? " · " + i.bids + " bids" : ""}</div>
+          <div>${(i.matched || []).map(m => `<span class="tag">${esc(m)}</span>`).join("")}</div></td>
+      <td class="hide-m"><span class="cat" style="color:${COLORS[i.category] || "inherit"}">${esc(i.category)}</span></td>
+      <td class="hide-m muted">${esc(i.budget || "")}</td>
+      <td class="hide-m muted">${ago(i.first_seen)}</td>
+    </tr>`).join("") || `<tr><td colspan="5" class="muted">Nothing matches this filter.</td></tr>`;
+  document.querySelectorAll(".kpi").forEach(k => k.classList.toggle("on", k.dataset.cat === CAT));
+}
+fetch("data.json", {cache: "no-store"}).then(r => r.json()).then(d => {
+  // newest day first, best score first within a day
+  d.items.sort((a, b) => b.first_seen.slice(0, 10).localeCompare(a.first_seen.slice(0, 10)) || b.score - a.score);
+  DATA = d;
+  const hours = (Date.now() - new Date(d.updated)) / 36e5;
+  document.getElementById("updated").textContent = `Live · updated ${ago(d.updated)} · runs daily on GitHub Actions`;
+  if (hours > 36) document.getElementById("live").classList.add("stale");
+  const w = d.summary.last_7d, m = d.summary.last_30d, max = Math.max(1, ...Object.values(w));
+  document.getElementById("kpis").innerHTML = Object.keys(w).map(c => `
+    <div class="kpi" data-cat="${esc(c)}"><b>${w[c]}</b><span>${esc(c)} · last 7 days</span>
+      <div class="bar"><div style="width:${100 * w[c] / max}%;background:${COLORS[c]}"></div></div>
+      <span>${m[c]} in 30 days</span></div>`).join("");
+  document.querySelectorAll(".kpi").forEach(k => k.onclick = () => { CAT = CAT === k.dataset.cat ? null : k.dataset.cat; render(); });
+  const r = d.runs[d.runs.length - 1];
+  document.getElementById("funnel").innerHTML = [
+    [r.raw, "collected"], [r.dup_id + r.dup_cross, "duplicates removed"], [r.low_score, "filtered by rules"], [r.new, "new relevant"]
+  ].map(([n, t], idx) => `${idx ? '<span class="arrow">→</span>' : ""}<div class="step"><b>${n}</b>${t}</div>`).join("");
+  render();
+}).catch(() => { document.getElementById("updated").textContent = "Data file not available yet"; });
+document.getElementById("q").addEventListener("input", render);
+</script>
+</body>
+</html>
