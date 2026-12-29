@@ -1,6 +1,599 @@
 {
- "updated": "2026-12-28T13:08:33.460916+00:00",
+ "updated": "2026-12-29T14:58:17.699227+00:00",
  "items": [
+  {
+   "source": "Freelancer.com",
+   "source_id": "40888532",
+   "title": "Configure 3 AI Agents Using Claude Code, OpenAI & n8n",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-automation/Configure-Agents-Using-Claude-Code",
+   "published": "2026-12-29T14:26:10+00:00",
+   "tags": [
+    "OpenAI",
+    "AI Chatbot Development",
+    "AI Model Development",
+    "AI Agents",
+    "Claude (Anthropic)",
+    "AI Agent Swarms",
+    "n8n",
+    "AI Automation",
+    "AI Workflow Automation"
+   ],
+   "budget": "30-250 AUD",
+   "bids": 109,
+   "score": 40,
+   "category": "AI agents & LLM",
+   "matched": [
+    "ai agent",
+    "ai agents",
+    "automation",
+    "chatbot",
+    "claude",
+    "n8n",
+    "openai",
+    "workflow automation"
+   ],
+   "fp": "5d76093a5b7188b8",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40888383",
+   "title": "Project Title: AI Voice Calling Agent for Automated Cold Calling, Lead Generation & WhatsApp Follow-ups",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-chatbot/Project-Title-Voice-Calling-Agent",
+   "published": "2026-12-29T11:48:21+00:00",
+   "tags": [
+    "Visual Basic",
+    "Excel",
+    "Software Architecture",
+    "Microsoft Access",
+    "AI Chatbot",
+    "AI Model Development",
+    "AI Development",
+    "AI Voice Agents",
+    "AI Integration",
+    "AI Automation"
+   ],
+   "budget": "37500-75000 INR",
+   "bids": 52,
+   "score": 17,
+   "category": "Chatbots & voice",
+   "matched": [
+    "ai agent",
+    "automation",
+    "chatbot",
+    "whatsapp"
+   ],
+   "fp": "d3b7469d6a91e1f9",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40887331",
+   "title": "AI-Powered Website Backup Automation",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-automation/Powered-Website-Backup-Automation",
+   "published": "2026-12-28T17:44:38+00:00",
+   "tags": [
+    "PHP",
+    "Website Design",
+    "Graphic Design",
+    "HTML",
+    "Web Development",
+    "n8n",
+    "AI Automation",
+    "AI App Development"
+   ],
+   "budget": "10-30 USD",
+   "bids": 127,
+   "score": 14,
+   "category": "Workflow automation",
+   "matched": [
+    "ai agent",
+    "automation",
+    "n8n"
+   ],
+   "fp": "8651f8c04b4942e5",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40888289",
+   "title": "AI Daily Admin Automation Setup",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-automation/Daily-Admin-Automation-Setup",
+   "published": "2026-12-29T10:06:51+00:00",
+   "tags": [
+    "PHP",
+    "Software Architecture",
+    "HTML",
+    "Life Coaching",
+    "Social Media Marketing",
+    "AI Automation",
+    "AI Workflow Automation"
+   ],
+   "budget": "10-30 USD",
+   "bids": 148,
+   "score": 11,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "whatsapp",
+    "workflow automation"
+   ],
+   "fp": "8924064a2544e1a0",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40888280",
+   "title": "Claude Team Automation Setup",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-agents/Claude-Team-Automation-Setup",
+   "published": "2026-12-29T09:59:39+00:00",
+   "tags": [
+    "Project Management",
+    "Cloud Computing",
+    "Asana",
+    "Power Automate",
+    "Data Protection",
+    "Microsoft 365",
+    "AI Agents",
+    "Workflow Automation"
+   ],
+   "budget": "18-36 GBP /hr",
+   "bids": 64,
+   "score": 18,
+   "category": "AI agents & LLM",
+   "matched": [
+    "ai agents",
+    "automation",
+    "claude",
+    "workflow automation"
+   ],
+   "fp": "d54f7ddbc0feedc6",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40888229",
+   "title": "Build MediXG Pharmacy Intelligence Platform",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-chatbot/Build-MediXG-Pharmacy-Intelligence",
+   "published": "2026-12-29T09:32:12+00:00",
+   "tags": [
+    "PHP",
+    "Website Design",
+    "CRM",
+    "ERP",
+    "MySQL",
+    "HTML",
+    "AI Chatbot",
+    "AI Development"
+   ],
+   "budget": "750-1250 INR /hr",
+   "bids": 92,
+   "score": 7,
+   "category": "Chatbots & voice",
+   "matched": [
+    "automation",
+    "chatbot"
+   ],
+   "fp": "4fe66c606e883c37",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40888147",
+   "title": "MCP Freelancer Project Management Integration",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-chatbot/MCP-Freelancer-Project-Management",
+   "published": "2026-12-29T08:20:19+00:00",
+   "tags": [
+    "Project Management",
+    "Artificial Intelligence",
+    "API Integration",
+    "AI Chatbot",
+    "AI Development",
+    "MCP",
+    "Chatbot Development",
+    "AI Workflow Automation"
+   ],
+   "budget": "250-750 EUR",
+   "bids": 306,
+   "score": 20,
+   "category": "AI agents & LLM",
+   "matched": [
+    "automation",
+    "chatbot",
+    "claude",
+    "mcp",
+    "workflow automation"
+   ],
+   "fp": "a4f3c2432903718c",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40887941",
+   "title": "todos contentos",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/api-integration/todos-contentos",
+   "published": "2026-12-29T05:44:18+00:00",
+   "tags": [
+    "API Integration",
+    "AI Chatbot",
+    "AI Development",
+    "AI Voice Agents",
+    "AI Integration",
+    "Chatbot Development",
+    "AI Automation",
+    "AI Workflow Automation"
+   ],
+   "budget": "250-750 USD",
+   "bids": 213,
+   "score": 15,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "chatbot",
+    "mcp",
+    "workflow automation"
+   ],
+   "fp": "193ab75c9588729e",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40887902",
+   "title": "Gas City AI Coding Setup",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-development/Gas-City-Coding-Setup",
+   "published": "2026-12-29T05:12:10+00:00",
+   "tags": [
+    "AI Chatbot Development",
+    "AI Model Development",
+    "AI Development",
+    "AI Integration",
+    "AI Automation",
+    "AI Ethics",
+    "AI Quality Assurance",
+    "AI Strategy",
+    "AI Training Data",
+    "AI Workflow Automation"
+   ],
+   "budget": "15-25 USD /hr",
+   "bids": 96,
+   "score": 11,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "chatbot",
+    "workflow automation"
+   ],
+   "fp": "bb63f59b4f7ec77a",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40887399",
+   "title": "AI INCOME OPPORTUNITIES – Discover 30+ Ways to Earn with AI",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-content-creation/INCOME-OPPORTUNITIES-Discover-Ways-Earn",
+   "published": "2026-12-28T18:44:46+00:00",
+   "tags": [
+    "Graphic Design",
+    "Logo Design",
+    "eBooks",
+    "Content Writing",
+    "AI Chatbot",
+    "AI Content Creation",
+    "AI Automation",
+    "AI App Development"
+   ],
+   "budget": "600-1500 INR",
+   "bids": 13,
+   "score": 7,
+   "category": "Chatbots & voice",
+   "matched": [
+    "automation",
+    "chatbot"
+   ],
+   "fp": "8f4beafcc244f119",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40879672",
+   "title": "Comercial autónomo a comisión (40 % recurrente) - servicios digitales",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/sales/Comercial-aut-nomo-comisi-recurrente",
+   "published": "2026-12-29T09:52:26+00:00",
+   "tags": [
+    "Sales",
+    "Customer Service",
+    "Digital Marketing",
+    "Sales Promotion",
+    "Account Management",
+    "Sales Management",
+    "Lead Generation",
+    "B2B Marketing",
+    "Business Development",
+    "AI Chatbot"
+   ],
+   "budget": "8-10 EUR",
+   "bids": 14,
+   "score": 8,
+   "category": "Chatbots & voice",
+   "matched": [
+    "chatbot",
+    "whatsapp"
+   ],
+   "fp": "3098b134b7d15cfd",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40887991",
+   "title": "Global Web Scraping Partner Outreach",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/data-collection/Global-Web-Scraping-Partner-Outreach",
+   "published": "2026-12-29T05:59:19+00:00",
+   "tags": [
+    "Data Entry",
+    "Web Scraping",
+    "Leads",
+    "Email Marketing",
+    "Email Handling",
+    "Lead Generation",
+    "Data Collection",
+    "Data Management"
+   ],
+   "budget": "12500-37500 INR",
+   "bids": 25,
+   "score": 13,
+   "category": "Scraping & data",
+   "matched": [
+    "scraping",
+    "web scraping"
+   ],
+   "fp": "0dde604ef77c4077",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40887715",
+   "title": "Fix Yahoo Finance Python Scraper",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/data-extraction/Fix-Yahoo-Finance-Python-Scraper",
+   "published": "2026-12-29T01:45:25+00:00",
+   "tags": [
+    "Python",
+    "Data Processing",
+    "Web Scraping",
+    "Software Architecture",
+    "Data Extraction",
+    "API",
+    "Data Analysis"
+   ],
+   "budget": "8-15 USD /hr",
+   "bids": 242,
+   "score": 19,
+   "category": "Scraping & data",
+   "matched": [
+    "data extraction",
+    "scraper",
+    "scraping",
+    "web scraping"
+   ],
+   "fp": "750d6ad99e2f2e76",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40887226",
+   "title": "Build Long-Running AI Agent Startup",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-agents/Build-Long-Running-Agent-Startup",
+   "published": "2026-12-28T16:11:39+00:00",
+   "tags": [
+    "PHP",
+    "Website Design",
+    "Graphic Design",
+    "HTML",
+    "AI Chatbot Development",
+    "AI Development",
+    "AI Agents",
+    "AI Automation"
+   ],
+   "budget": "12500-37500 INR",
+   "bids": 113,
+   "score": 19,
+   "category": "AI agents & LLM",
+   "matched": [
+    "ai agent",
+    "ai agents",
+    "automation",
+    "chatbot"
+   ],
+   "fp": "084c819109773fa4",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40887459",
+   "title": "Gas City Setup for AI Coding",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-code-review/Gas-City-Setup-for-Coding",
+   "published": "2026-12-28T19:55:16+00:00",
+   "tags": [
+    "AI Development",
+    "AI Agents",
+    "AI Integration",
+    "AI Code Review"
+   ],
+   "budget": "25-50 USD /hr",
+   "bids": 93,
+   "score": 8,
+   "category": "AI agents & LLM",
+   "matched": [
+    "ai agents",
+    "claude"
+   ],
+   "fp": "63ef97083a1acc36",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40887102",
+   "title": "Looking for Previously Banned and Reinstated Claude Accounts",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/account-management/Looking-for-Previously-Banned-Reinstated",
+   "published": "2026-12-28T14:41:01+00:00",
+   "tags": [
+    "Customer Support",
+    "Compliance",
+    "Account Management",
+    "AI Consulting",
+    "AI Model Development",
+    "AI Research",
+    "AI Integration",
+    "AI Compliance",
+    "AI Ethics",
+    "AI Governance"
+   ],
+   "budget": "30-250 USD",
+   "bids": 17,
+   "score": 6,
+   "category": "AI agents & LLM",
+   "matched": [
+    "claude",
+    "customer support"
+   ],
+   "fp": "8e272624b75e0faa",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40887609",
+   "title": "Build Clappia Employee Workspace",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/workflow-automation/Build-Clappia-Employee-Workspace",
+   "published": "2026-12-28T22:59:23+00:00",
+   "tags": [
+    "PHP",
+    "Website Design",
+    "Project Management",
+    "Software Architecture",
+    "HTML",
+    "App Development",
+    "User Experience Research",
+    "Workflow Automation"
+   ],
+   "budget": "750-1250 INR /hr",
+   "bids": 54,
+   "score": 9,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "whatsapp",
+    "workflow automation"
+   ],
+   "fp": "39a4943db18ef834",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40887305",
+   "title": "Atención WhatsApp Business a Clientes",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/customer-service/Atenci-WhatsApp-Business-Clientes",
+   "published": "2026-12-28T17:25:59+00:00",
+   "tags": [
+    "Customer Support",
+    "Content Writing",
+    "Customer Service",
+    "Social Media Management",
+    "Customer Experience",
+    "Chatbot",
+    "Chatbot Development"
+   ],
+   "budget": "15-25 USD /hr",
+   "bids": 109,
+   "score": 11,
+   "category": "Chatbots & voice",
+   "matched": [
+    "chatbot",
+    "customer support",
+    "whatsapp"
+   ],
+   "fp": "31a0e5644c53f705",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40887085",
+   "title": "Customer Service WhatsApp Produk Digital",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/customer-service/Customer-Service-WhatsApp-Produk-Digital",
+   "published": "2026-12-28T14:19:19+00:00",
+   "tags": [
+    "Customer Support",
+    "Virtual Assistant",
+    "Technical Support",
+    "Customer Service",
+    "Social Media Management",
+    "Customer Retention",
+    "Customer Experience"
+   ],
+   "budget": "30-250 USD",
+   "bids": 23,
+   "score": 6,
+   "category": "Chatbots & voice",
+   "matched": [
+    "customer support",
+    "whatsapp"
+   ],
+   "fp": "2227282f1d4f4d1a",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "We Work Remotely",
+   "source_id": "https://weworkremotely.com/remote-jobs/livekit-staff-developer-advocate-content",
+   "title": "Staff Developer Advocate – Content",
+   "company": "LiveKit",
+   "url": "https://weworkremotely.com/remote-jobs/livekit-staff-developer-advocate-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "published": "2026-11-30T20:40:42+00:00",
+   "tags": [],
+   "score": 12,
+   "category": "AI agents & LLM",
+   "matched": [
+    "ai agents",
+    "openai",
+    "voice ai"
+   ],
+   "fp": "48c6403d43fa65eb",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
+  {
+   "source": "We Work Remotely",
+   "source_id": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada",
+   "title": "Senior Software Developer, Agentic AI - Canada",
+   "company": "Clover Health",
+   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-developer-agentic-ai-canada?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "published": "2026-11-30T18:33:54+00:00",
+   "tags": [],
+   "score": 11,
+   "category": "AI agents & LLM",
+   "matched": [
+    "agentic",
+    "etl",
+    "rag"
+   ],
+   "fp": "258e2a34aa5ee09f",
+   "first_seen": "2026-12-29T14:58:17.699227+00:00"
+  },
   {
    "source": "Freelancer.com",
    "source_id": "40886987",
@@ -1661,6 +2254,14 @@
    "dup_cross": 76,
    "low_score": 223,
    "new": 2
+  },
+  {
+   "at": "2026-12-29T14:58:17.699227+00:00",
+   "raw": 379,
+   "dup_id": 53,
+   "dup_cross": 97,
+   "low_score": 208,
+   "new": 21
   }
  ]
 }
