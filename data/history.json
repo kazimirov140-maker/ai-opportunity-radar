@@ -1,6 +1,530 @@
 {
- "updated": "2026-12-29T14:58:17.699227+00:00",
+ "updated": "2026-12-30T14:16:00.280253+00:00",
  "items": [
+  {
+   "source": "Freelancer.com",
+   "source_id": "40889790",
+   "title": "AI Agent for Lead Generation, LinkedIn Outreach & Sales Automation",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-automation/Agent-for-Lead-Generation-LinkedIn",
+   "published": "2026-12-30T10:37:32+00:00",
+   "tags": [
+    "Python",
+    "Automation",
+    "AI Chatbot",
+    "AI Development",
+    "AI Agents",
+    "AI Integration",
+    "AI Automation"
+   ],
+   "budget": "250-750 USD",
+   "bids": 39,
+   "score": 26,
+   "category": "AI agents & LLM",
+   "matched": [
+    "ai agent",
+    "ai agents",
+    "automation",
+    "chatbot",
+    "n8n"
+   ],
+   "fp": "abd12c3e182bec1c",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40890029",
+   "title": "AI Interview and Backend Support",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/backend-development/Interview-Backend-Support",
+   "published": "2026-12-30T14:06:01+00:00",
+   "tags": [
+    "Python",
+    "Golang",
+    "Node.js",
+    "Backend Development",
+    "API Development",
+    "Software Engineering",
+    "AI Chatbot Development",
+    "AI Development",
+    "AI Automation",
+    "AI Quality Assurance"
+   ],
+   "budget": "250-750 USD",
+   "bids": 110,
+   "score": 7,
+   "category": "Chatbots & voice",
+   "matched": [
+    "automation",
+    "chatbot"
+   ],
+   "fp": "3574b0a09742c2e1",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40890003",
+   "title": "Regional Business Development Partners – Commission-Based Opportunity",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/business-development/Regional-Business-Development-Partners",
+   "published": "2026-12-30T13:37:25+00:00",
+   "tags": [
+    "Logo Design",
+    "Sales",
+    "Illustrator",
+    "Marketing",
+    "Research Writing",
+    "Corporate Identity",
+    "Business Development",
+    "AI App Development"
+   ],
+   "budget": "250-750 USD",
+   "bids": 7,
+   "score": 7,
+   "category": "AI agents & LLM",
+   "matched": [
+    "agentic",
+    "automation",
+    "customer support"
+   ],
+   "fp": "90e80fa9c026047c",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40889739",
+   "title": "AI-Powered Bulk Email Campaign -- 2",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/marketing/Powered-Bulk-Email-Campaign",
+   "published": "2026-12-30T09:50:32+00:00",
+   "tags": [
+    "Marketing",
+    "Web Scraping",
+    "Email Marketing",
+    "Email Handling",
+    "Digital Marketing",
+    "SMTP",
+    "Email Campaign",
+    "AI Content Creation",
+    "AI Writing",
+    "Claude (Anthropic)"
+   ],
+   "budget": "10-30 USD",
+   "bids": 36,
+   "score": 12,
+   "category": "Scraping & data",
+   "matched": [
+    "claude",
+    "scraping",
+    "web scraping"
+   ],
+   "fp": "b4acc64ccfd6e3f5",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40889510",
+   "title": "Film a Real Phone Video of a Laptop (No AI Video), 30-40 Seconds",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/video-production/Film-Instagram-Reel-Shopify-Store",
+   "published": "2026-12-30T08:10:17+00:00",
+   "tags": [
+    "Video Services",
+    "Voice Talent",
+    "Shopify",
+    "Video Production",
+    "Video Editing",
+    "Instagram Marketing",
+    "Content Creation"
+   ],
+   "budget": "600-1000 INR",
+   "bids": 16,
+   "score": 7,
+   "category": "AI agents & LLM",
+   "matched": [
+    "claude",
+    "mcp"
+   ],
+   "fp": "04c7e86d2d351ba0",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40889580",
+   "title": "Long-Term Software Agency Partnership",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/php/Long-Term-Software-Agency-Partnership",
+   "published": "2026-12-30T08:06:16+00:00",
+   "tags": [
+    "PHP",
+    "Python",
+    "Software Testing",
+    "Node.js",
+    "Laravel",
+    "React.js",
+    "API",
+    "Flutter",
+    "DevOps",
+    "API Development"
+   ],
+   "budget": "150000-250000 INR",
+   "bids": 149,
+   "score": 10,
+   "category": "AI agents & LLM",
+   "matched": [
+    "ai agents",
+    "automation",
+    "llm"
+   ],
+   "fp": "e547431dfdf73365",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40889512",
+   "title": "AI Crypto Trading Assistant",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/api-integration/Crypto-Trading-Assistant",
+   "published": "2026-12-30T07:21:54+00:00",
+   "tags": [
+    "API Integration",
+    "Cryptocurrency",
+    "AI Chatbot",
+    "AI Model Development",
+    "AI Development",
+    "AI Automation",
+    "AI Strategy",
+    "Trading Bot Development"
+   ],
+   "budget": "30-250 USD",
+   "bids": 86,
+   "score": 7,
+   "category": "Chatbots & voice",
+   "matched": [
+    "automation",
+    "chatbot"
+   ],
+   "fp": "6e4dbdd859bd6be4",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40889508",
+   "title": "We're Hiring: Business Development Executive / Sales Partner (Commission-Based)",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/mern/Hiring-Business-Development-Executive",
+   "published": "2026-12-30T07:17:20+00:00",
+   "tags": [
+    "Mobile App Development",
+    "iPhone",
+    "Android",
+    "Node.js",
+    "MongoDB",
+    "API Development",
+    "MERN"
+   ],
+   "budget": "12500-37500 INR",
+   "bids": 25,
+   "score": 7,
+   "category": "AI agents & LLM",
+   "matched": [
+    "ai agents",
+    "automation"
+   ],
+   "fp": "95e8827257177b4a",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40889725",
+   "title": "Australian Racing Data Backfill",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/sqlite/Australian-Racing-Data-Backfill",
+   "published": "2026-12-30T09:38:05+00:00",
+   "tags": [
+    "Python",
+    "Web Scraping",
+    "MySQL",
+    "Data Mining",
+    "SQLite",
+    "Data Extraction",
+    "Data Analysis",
+    "Selenium",
+    "API Integration",
+    "Pandas"
+   ],
+   "budget": "250-750 AUD",
+   "bids": 131,
+   "score": 13,
+   "category": "Scraping & data",
+   "matched": [
+    "data extraction",
+    "scraping",
+    "web scraping"
+   ],
+   "fp": "ff864f3542717800",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40889010",
+   "title": "Java Website Text Capture Tool",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/api-integration/Java-Website-Text-Capture-Tool",
+   "published": "2026-12-29T22:03:00+00:00",
+   "tags": [
+    "Java",
+    "JavaScript",
+    "Web Scraping",
+    "Software Architecture",
+    "Data Extraction",
+    "API Integration"
+   ],
+   "budget": "250-750 USD",
+   "bids": 280,
+   "score": 15,
+   "category": "Scraping & data",
+   "matched": [
+    "automation",
+    "data extraction",
+    "scraping",
+    "web scraping"
+   ],
+   "fp": "87406c9ec3c0062a",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40888732",
+   "title": "Bulk Apollo.io and Hunter.io scraping",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/data-extraction/Bulk-Apollo-Hunter-scraping",
+   "published": "2026-12-29T17:13:19+00:00",
+   "tags": [
+    "Data Processing",
+    "Data Entry",
+    "Excel",
+    "Web Scraping",
+    "Data Mining",
+    "Data Extraction",
+    "Lead Generation",
+    "Automation",
+    "Data Collection",
+    "Data Management"
+   ],
+   "budget": "250-750 USD",
+   "bids": 59,
+   "score": 17,
+   "category": "Scraping & data",
+   "matched": [
+    "automation",
+    "data extraction",
+    "scraping",
+    "web scraping"
+   ],
+   "fp": "d4b4dc00a647fbd9",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40889682",
+   "title": "Beauty Business Marketing Automation",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-automation/Beauty-Business-Marketing-Automation",
+   "published": "2026-12-30T09:09:36+00:00",
+   "tags": [
+    "Facebook Marketing",
+    "Marketing",
+    "Content Writing",
+    "Social Media Marketing",
+    "Chatbot",
+    "Content Creation",
+    "AI Content Editing",
+    "AI Automation"
+   ],
+   "budget": "250-750 USD",
+   "bids": 119,
+   "score": 12,
+   "category": "Chatbots & voice",
+   "matched": [
+    "automation",
+    "chatbot",
+    "claude"
+   ],
+   "fp": "6ef6e0c46dcfc9e6",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40889152",
+   "title": "Senior AI/ML Engineer (LLM) -- 2",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/python/Senior-Engineer-LLM",
+   "published": "2026-12-30T01:28:15+00:00",
+   "tags": [
+    "Python",
+    "Machine Learning (ML)",
+    "Prompt Engineering",
+    "AI Model Development",
+    "AI Research",
+    "AI Development",
+    "AI Agents",
+    "AI Integration",
+    "AI Training Data",
+    "AI Workflow Automation"
+   ],
+   "budget": "15-25 USD /hr",
+   "bids": 183,
+   "score": 25,
+   "category": "AI agents & LLM",
+   "matched": [
+    "agentic",
+    "ai agents",
+    "automation",
+    "llm",
+    "prompt",
+    "rag",
+    "workflow automation"
+   ],
+   "fp": "9c6e814d37e0db2e",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40888809",
+   "title": "Build a Custom AI Agent",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-development/Build-Custom-Agent",
+   "published": "2026-12-29T18:13:14+00:00",
+   "tags": [
+    "Graphic Design",
+    "Logo Design",
+    "Illustrator",
+    "UML Design",
+    "Large Language Model",
+    "AI Development",
+    "AI Integration",
+    "AI Automation"
+   ],
+   "budget": "100-400 INR /hr",
+   "bids": 37,
+   "score": 17,
+   "category": "AI agents & LLM",
+   "matched": [
+    "ai agent",
+    "ai agents",
+    "automation",
+    "llm"
+   ],
+   "fp": "31c6ab93718714d7",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40889237",
+   "title": "Automate Freight Invoice Processing",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/automation/Automate-Freight-Invoice-Processing",
+   "published": "2026-12-30T04:01:02+00:00",
+   "tags": [
+    "Visual Basic",
+    "Data Processing",
+    "Excel",
+    "Software Architecture",
+    "Email Handling",
+    "Data Extraction",
+    "Automation",
+    "Data Management"
+   ],
+   "budget": "15-25 USD /hr",
+   "bids": 21,
+   "score": 6,
+   "category": "Scraping & data",
+   "matched": [
+    "automation",
+    "data extraction"
+   ],
+   "fp": "1ed7cd32a8073ad9",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40888985",
+   "title": "Setup Copilot Agents for Automation",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-automation/Setup-Copilot-Agents-for-Automation",
+   "published": "2026-12-29T21:39:17+00:00",
+   "tags": [
+    "Automation",
+    "Chatbot",
+    "Microsoft Word",
+    "AI Chatbot Development",
+    "AI Content Creation",
+    "AI Content Writing",
+    "AI Automation",
+    "AI Workflow Automation"
+   ],
+   "budget": "18-36 GBP /hr",
+   "bids": 187,
+   "score": 13,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "chatbot",
+    "workflow automation"
+   ],
+   "fp": "98bf9d28c169ecb3",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40888941",
+   "title": "Automation Developer Sales Partnership - Increase your daily bids and leads for Automation Development",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/automation/Automation-Developer-Sales-Partnership",
+   "published": "2026-12-29T20:42:13+00:00",
+   "tags": [
+    "PHP",
+    "Mobile App Development",
+    "Software Architecture",
+    "Automation",
+    "API Development",
+    "AI Chatbot Development",
+    "AI Development",
+    "AI Automation",
+    "Workflow Automation",
+    "AI Workflow Automation"
+   ],
+   "budget": "250-750 USD",
+   "bids": 84,
+   "score": 13,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "chatbot",
+    "workflow automation"
+   ],
+   "fp": "6bce77833454b2c4",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
+  {
+   "source": "We Work Remotely",
+   "source_id": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai",
+   "title": "Senior Software Engineer, Agentic AI",
+   "company": "Clover Health",
+   "url": "https://weworkremotely.com/remote-jobs/clover-health-senior-software-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "published": "2026-12-01T18:31:09+00:00",
+   "tags": [],
+   "score": 11,
+   "category": "AI agents & LLM",
+   "matched": [
+    "agentic",
+    "etl",
+    "rag"
+   ],
+   "fp": "1b6e7aa0af71636a",
+   "first_seen": "2026-12-30T14:16:00.280253+00:00"
+  },
   {
    "source": "Freelancer.com",
    "source_id": "40888532",
@@ -2262,6 +2786,14 @@
    "dup_cross": 97,
    "low_score": 208,
    "new": 21
+  },
+  {
+   "at": "2026-12-30T14:16:00.280253+00:00",
+   "raw": 374,
+   "dup_id": 55,
+   "dup_cross": 94,
+   "low_score": 207,
+   "new": 18
   }
  ]
 }
