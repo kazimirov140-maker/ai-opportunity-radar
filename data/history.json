@@ -1,6 +1,507 @@
 {
- "updated": "2026-12-30T14:16:00.280253+00:00",
+ "updated": "2026-12-31T14:28:02.534478+00:00",
  "items": [
+  {
+   "source": "Freelancer.com",
+   "source_id": "40891362",
+   "title": "Find Rare Free Electronic Releases and upload them to Torrentech.org",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/data-collection/Find-Rare-Free-Electronic-Releases",
+   "published": "2026-12-31T14:18:21+00:00",
+   "tags": [
+    "Data Entry",
+    "Web Scraping",
+    "Music",
+    "Digital Art",
+    "Content Creation",
+    "Music Production",
+    "Data Collection",
+    "Data Management",
+    "Cryptocurrency",
+    "Asset Tagging"
+   ],
+   "budget": "250-750 USD",
+   "bids": 5,
+   "score": 14,
+   "category": "Scraping & data",
+   "matched": [
+    "ai agent",
+    "scraping",
+    "web scraping"
+   ],
+   "fp": "95788d0fadc72520",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40891143",
+   "title": "Windows Local AI Environment Setup",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-hw-sw/Windows-Local-Environment-Setup",
+   "published": "2026-12-31T12:29:04+00:00",
+   "tags": [
+    "CUDA",
+    "AI (Artificial Intelligence) HW/SW",
+    "Website Build",
+    "AI Model Development",
+    "AI Development",
+    "Ollama",
+    "AI Integration",
+    "AI Training Data",
+    "AI Workflow Automation"
+   ],
+   "budget": "400-750 INR /hr",
+   "bids": 30,
+   "score": 12,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "claude",
+    "llm",
+    "workflow automation"
+   ],
+   "fp": "cf02b8125d68fd62",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40891273",
+   "title": "Build Internal RAG AI Assistant",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-chatbot-development/Build-Internal-RAG-Assistant",
+   "published": "2026-12-31T12:00:26+00:00",
+   "tags": [
+    "PHP",
+    "Website Design",
+    "Graphic Design",
+    "HTML",
+    "AI Chatbot Development",
+    "AI Model Development",
+    "AI Development",
+    "AI Integration"
+   ],
+   "budget": "750-1250 INR /hr",
+   "bids": 95,
+   "score": 16,
+   "category": "AI agents & LLM",
+   "matched": [
+    "chatbot",
+    "claude",
+    "openai",
+    "rag"
+   ],
+   "fp": "e8dccfcaa9cc1724",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40891022",
+   "title": "SEO, AEO, GEO & SXO Expert Needed to Optimise Redesigned B2B Technology Website",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/content-strategy/SEO-AEO-GEO-SXO-Expert",
+   "published": "2026-12-31T08:05:10+00:00",
+   "tags": [
+    "Website Design",
+    "Internet Marketing",
+    "SEO",
+    "Link Building",
+    "Conversion Rate Optimization",
+    "Content Marketing",
+    "Content Strategy",
+    "Keyword Research",
+    "Lead Generation",
+    "Competitor Analysis"
+   ],
+   "budget": "37500-75000 INR",
+   "bids": 100,
+   "score": 6,
+   "category": "AI agents & LLM",
+   "matched": [
+    "agentic",
+    "automation"
+   ],
+   "fp": "d2e88883aafd51db",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40890722",
+   "title": "Part-Time On-Camera Product Tester (Irvine, CA, On-Site)",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/video-editing/Part-Time-Camera-Product-Tester",
+   "published": "2026-12-31T03:33:40+00:00",
+   "tags": [
+    "Video Services",
+    "Video Upload",
+    "Video Production",
+    "Video Editing",
+    "Local Job",
+    "Video Post-editing",
+    "Video Hardware",
+    "Content Creation",
+    "Video Streaming",
+    "Video Conferencing"
+   ],
+   "budget": "25-50 USD /hr",
+   "bids": 12,
+   "score": 12,
+   "category": "AI agents & LLM",
+   "matched": [
+    "ai agent",
+    "ai agents",
+    "automation"
+   ],
+   "fp": "5167c5ac035c5f11",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40890681",
+   "title": "Power Automate Invoice Processing",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-integration/Power-Automate-Invoice-Processing",
+   "published": "2026-12-31T03:20:00+00:00",
+   "tags": [
+    "Data Extraction",
+    "Automation",
+    "Power Automate",
+    "Microsoft 365",
+    "AI Model Development",
+    "AI Integration",
+    "Workflow Automation",
+    "AI Quality Assurance"
+   ],
+   "budget": "15-25 USD /hr",
+   "bids": 138,
+   "score": 10,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "data extraction",
+    "workflow automation"
+   ],
+   "fp": "cbdc3e0964b59ab0",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40890642",
+   "title": "One-Page Site With AI Chatbot",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-chatbot/One-Page-Site-With-Chatbot",
+   "published": "2026-12-31T01:43:16+00:00",
+   "tags": [
+    "PHP",
+    "JavaScript",
+    "Website Design",
+    "Graphic Design",
+    "SEO",
+    "CSS",
+    "HTML",
+    "Web Development",
+    "Lead Generation",
+    "AI Chatbot"
+   ],
+   "budget": "10-30 AUD",
+   "bids": 199,
+   "score": 7,
+   "category": "Chatbots & voice",
+   "matched": [
+    "chatbot"
+   ],
+   "fp": "f03c53bdb94f1caf",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40890446",
+   "title": "AI Brain for Recruitment Automation",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-development/Brain-for-Recruitment-Automation",
+   "published": "2026-12-30T20:30:00+00:00",
+   "tags": [
+    "Project Management",
+    "UML Design",
+    "Technical Writing",
+    "Salesforce.com",
+    "AI Model Development",
+    "AI Development",
+    "AI Agents",
+    "AI Workflow Automation"
+   ],
+   "budget": "750-1500 EUR",
+   "bids": 245,
+   "score": 19,
+   "category": "Workflow automation",
+   "matched": [
+    "ai agents",
+    "automation",
+    "openai",
+    "whatsapp",
+    "workflow automation"
+   ],
+   "fp": "d5027b2f43e39354",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40890122",
+   "title": "Improve Hindi-English Real Estate Voice Agent",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-chatbot-development/Improve-Hindi-English-Real-Estate",
+   "published": "2026-12-30T15:12:52+00:00",
+   "tags": [
+    "Prompt Engineering",
+    "Chatbot Prompt Writing",
+    "AI Chatbot Development",
+    "AI Model Development",
+    "Conversational AI",
+    "Voice Modulation and Audio Programming",
+    "AI Voice Agents",
+    "AI Integration",
+    "Voice Agents",
+    "Speech Recognition"
+   ],
+   "budget": "12500-37500 INR",
+   "bids": 62,
+   "score": 24,
+   "category": "Chatbots & voice",
+   "matched": [
+    "chatbot",
+    "claude",
+    "conversational ai",
+    "prompt",
+    "voice agent",
+    "whatsapp"
+   ],
+   "fp": "89dbb036aa2c5c06",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40891082",
+   "title": "Scrape ThreeBestRated Business Listings",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/data-extraction/Scrape-ThreeBestRated-Business-Listings",
+   "published": "2026-12-31T08:46:42+00:00",
+   "tags": [
+    "PHP",
+    "Data Processing",
+    "Excel",
+    "Web Scraping",
+    "Data Mining",
+    "Data Extraction",
+    "Data Analysis",
+    "Data Management"
+   ],
+   "budget": "600-1500 INR",
+   "bids": 27,
+   "score": 13,
+   "category": "Scraping & data",
+   "matched": [
+    "data extraction",
+    "scraping",
+    "web scraping"
+   ],
+   "fp": "972769552fe0d059",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40890108",
+   "title": "Nightly Facebook Group Scraping Utility",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/api/Nightly-Facebook-Group-Scraping-Utility",
+   "published": "2026-12-30T14:59:06+00:00",
+   "tags": [
+    "PHP",
+    "Data Processing",
+    "Web Scraping",
+    "C# Programming",
+    "Software Architecture",
+    "JSON",
+    "Facebook API",
+    "Data Extraction",
+    "API",
+    "Automation"
+   ],
+   "budget": "30-250 USD",
+   "bids": 90,
+   "score": 17,
+   "category": "Scraping & data",
+   "matched": [
+    "automation",
+    "data extraction",
+    "scraping",
+    "web scraping"
+   ],
+   "fp": "bd3148ca10c6b6ca",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40890075",
+   "title": "Game Data Scraping Tool",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/data-scraping/Game-Data-Scraping-Tool",
+   "published": "2026-12-30T14:37:05+00:00",
+   "tags": [
+    "PHP",
+    "Python",
+    "Web Scraping",
+    "Software Architecture",
+    "Game Development",
+    "Data Scraping",
+    "API",
+    "Data Analysis"
+   ],
+   "budget": "30-250 USD",
+   "bids": 201,
+   "score": 11,
+   "category": "Scraping & data",
+   "matched": [
+    "scraping",
+    "web scraping"
+   ],
+   "fp": "4a0bf2c5fe6aa7fb",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40890472",
+   "title": "AI Research Writing Training -- 2",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/research/Research-Writing-Training",
+   "published": "2026-12-30T21:04:43+00:00",
+   "tags": [
+    "Research",
+    "Technical Writing",
+    "Education & Tutoring",
+    "Research Writing",
+    "Academic Writing",
+    "AI Chatbot",
+    "AI Content Writing",
+    "AI Research",
+    "AI Development",
+    "AI Ethics"
+   ],
+   "budget": "5000-20000 INR",
+   "bids": 41,
+   "score": 8,
+   "category": "Chatbots & voice",
+   "matched": [
+    "chatbot",
+    "claude"
+   ],
+   "fp": "3cec6b56eb0f65c4",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40890857",
+   "title": "Build Comprehensive HRMS Workflow System",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/software-development/Build-Comprehensive-HRMS-Workflow-System",
+   "published": "2026-12-31T05:41:36+00:00",
+   "tags": [
+    "Cloud Computing",
+    "Software Development",
+    "Full Stack Development",
+    "Data Visualization",
+    "API Development",
+    "Workflow Automation"
+   ],
+   "budget": "12500-37500 INR",
+   "bids": 93,
+   "score": 6,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "workflow automation"
+   ],
+   "fp": "6fec06eba034a639",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40890704",
+   "title": "Admin Chat WhatsApp dan Instagram",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/customer-service/Admin-Chat-WhatsApp-dan-Instagram-40890704",
+   "published": "2026-12-31T03:17:44+00:00",
+   "tags": [
+    "Sales",
+    "Customer Support",
+    "Social Media Marketing",
+    "Customer Service",
+    "Instagram",
+    "Digital Marketing",
+    "Social Media Management",
+    "Lead Generation"
+   ],
+   "budget": "10-30 USD",
+   "bids": 29,
+   "score": 6,
+   "category": "Chatbots & voice",
+   "matched": [
+    "customer support",
+    "whatsapp"
+   ],
+   "fp": "473c91cb9b2342c5",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40890674",
+   "title": "Set Up Zoho One for Furniture Retail",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/sales-management/Set-Zoho-One-for-Furniture",
+   "published": "2026-12-31T02:38:41+00:00",
+   "tags": [
+    "PHP",
+    "Customer Support",
+    "CRM",
+    "Salesforce.com",
+    "Zoho",
+    "Social Media Management",
+    "Sales Management",
+    "Workflow Automation"
+   ],
+   "budget": "250-750 AUD",
+   "bids": 177,
+   "score": 10,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "customer support",
+    "whatsapp",
+    "workflow automation"
+   ],
+   "fp": "15320c099280b726",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
+  {
+   "source": "Himalayas",
+   "source_id": "https://himalayas.app/companies/transperfect/jobs/computational-linguist-dutch",
+   "title": "Computational Linguist – Dutch",
+   "company": "TransPerfect",
+   "url": "https://himalayas.app/companies/transperfect/jobs/computational-linguist-dutch?utm_source=api",
+   "published": "2026-12-31T12:58:25+00:00",
+   "tags": [
+    "Computational-Linguist",
+    "Linguist",
+    "NLP-Specialist",
+    "Language-Data-Specialist"
+   ],
+   "score": 7,
+   "category": "AI agents & LLM",
+   "matched": [
+    "agentic",
+    "llm"
+   ],
+   "fp": "6b2e4e2d815e7c49",
+   "first_seen": "2026-12-31T14:28:02.534478+00:00"
+  },
   {
    "source": "Freelancer.com",
    "source_id": "40889790",
@@ -2794,6 +3295,14 @@
    "dup_cross": 94,
    "low_score": 207,
    "new": 18
+  },
+  {
+   "at": "2026-12-31T14:28:02.534478+00:00",
+   "raw": 363,
+   "dup_id": 58,
+   "dup_cross": 74,
+   "low_score": 214,
+   "new": 17
   }
  ]
 }
