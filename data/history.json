@@ -1,6 +1,391 @@
 {
- "updated": "2026-12-31T14:28:02.534478+00:00",
+ "updated": "2027-01-01T14:55:27.990106+00:00",
  "items": [
+  {
+   "source": "Freelancer.com",
+   "source_id": "40892347",
+   "title": "Personal AI Engineering Trainer Required – 30 Days",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/deep-learning/Personal-Engineering-Trainer-Required",
+   "published": "2027-01-01T14:32:42+00:00",
+   "tags": [
+    "Python",
+    "Electrical Engineering",
+    "Machine Learning (ML)",
+    "Mathematics",
+    "Deep Learning",
+    "Natural Language Processing",
+    "Generative AI",
+    "Large Language Model",
+    "MLOps",
+    "AI Development"
+   ],
+   "budget": "37500-75000 INR",
+   "bids": 16,
+   "score": 11,
+   "category": "AI agents & LLM",
+   "matched": [
+    "agentic",
+    "mcp",
+    "rag"
+   ],
+   "fp": "f36edefa79ec55fa",
+   "first_seen": "2027-01-01T14:55:27.990106+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40892171",
+   "title": "Video Editing and Dashboard Management",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-chatbot/Video-Editing-Dashboard-Management",
+   "published": "2027-01-01T11:11:21+00:00",
+   "tags": [
+    "PHP",
+    "Video Services",
+    "Facebook Marketing",
+    "Video Production",
+    "Video Editing",
+    "Data Visualization",
+    "AI Chatbot",
+    "AI Automation"
+   ],
+   "budget": "12500-37500 INR",
+   "bids": 46,
+   "score": 15,
+   "category": "Chatbots & voice",
+   "matched": [
+    "ai agent",
+    "automation",
+    "chatbot",
+    "whatsapp"
+   ],
+   "fp": "2eedceec50386b0d",
+   "first_seen": "2027-01-01T14:55:27.990106+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40892059",
+   "title": "Recruit Consulting Agency Resellers",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/business-consultant/Recruit-Consulting-Agency-Resellers",
+   "published": "2027-01-01T08:39:01+00:00",
+   "tags": [
+    "Sales",
+    "Customer Support",
+    "Lead Generation",
+    "Business Consulting",
+    "AI Chatbot",
+    "AI Development",
+    "AI Agent Swarms",
+    "AI Integration"
+   ],
+   "budget": "30-250 USD",
+   "bids": 44,
+   "score": 11,
+   "category": "Chatbots & voice",
+   "matched": [
+    "ai agent",
+    "chatbot",
+    "customer support"
+   ],
+   "fp": "db0ad8274169e822",
+   "first_seen": "2027-01-01T14:55:27.990106+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40891839",
+   "title": "Test Lathe AI Response Accuracy",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-quality-assurance/Test-Lathe-Response-Accuracy",
+   "published": "2027-01-01T03:42:54+00:00",
+   "tags": [
+    "AI Chatbot Development",
+    "AI Model Development",
+    "AI Content Creation",
+    "AI Research",
+    "AI Development",
+    "AI Automation",
+    "AI Compliance",
+    "AI Quality Assurance"
+   ],
+   "budget": "10-30 USD",
+   "bids": 54,
+   "score": 7,
+   "category": "Chatbots & voice",
+   "matched": [
+    "automation",
+    "chatbot"
+   ],
+   "fp": "7e3282b6a588fe8e",
+   "first_seen": "2027-01-01T14:55:27.990106+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40891834",
+   "title": "AI Agent for Business Automation",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-automation/Agent-for-Business-Automation",
+   "published": "2027-01-01T03:26:31+00:00",
+   "tags": [
+    "API Development",
+    "AI Integration",
+    "AI Automation",
+    "Workflow Automation"
+   ],
+   "budget": "750-1500 USD",
+   "bids": 280,
+   "score": 15,
+   "category": "Workflow automation",
+   "matched": [
+    "ai agent",
+    "automation",
+    "workflow automation"
+   ],
+   "fp": "8b7c6e9aba004171",
+   "first_seen": "2027-01-01T14:55:27.990106+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40892358",
+   "title": "WhatsApp Group Management Dashboard",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/web-development/WhatsApp-Group-Management-Dashboard",
+   "published": "2027-01-01T14:52:01+00:00",
+   "tags": [
+    "PHP",
+    ".NET",
+    "Excel",
+    "Software Architecture",
+    "Microsoft Access",
+    "Web Development",
+    "Database Management",
+    "API Development"
+   ],
+   "budget": "600-1500 INR",
+   "bids": 10,
+   "score": 7,
+   "category": "Chatbots & voice",
+   "matched": [
+    "automation",
+    "whatsapp"
+   ],
+   "fp": "bbd6ee986e796bf8",
+   "first_seen": "2027-01-01T14:55:27.990106+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40892346",
+   "title": "Build Custom Internal Management System",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/php/Build-Custom-Internal-Management-System",
+   "published": "2027-01-01T14:31:04+00:00",
+   "tags": [
+    "PHP",
+    "JavaScript",
+    "Software Architecture",
+    "CRM",
+    "MySQL",
+    "Laravel",
+    "Database Development",
+    "Web Application",
+    "Workflow Automation"
+   ],
+   "budget": "250-750 GBP",
+   "bids": 169,
+   "score": 6,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "workflow automation"
+   ],
+   "fp": "f3305c4f49c64702",
+   "first_seen": "2027-01-01T14:55:27.990106+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40891490",
+   "title": "Automate Web Data Collection",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/automation/Automate-Web-Data-Collection",
+   "published": "2026-12-31T17:01:49+00:00",
+   "tags": [
+    "Python",
+    "Excel",
+    "Web Scraping",
+    "Software Architecture",
+    "Data Mining",
+    "Google Sheets",
+    "Automation",
+    "Data Collection"
+   ],
+   "budget": "12500-37500 INR",
+   "bids": 87,
+   "score": 11,
+   "category": "Scraping & data",
+   "matched": [
+    "automation",
+    "scraping",
+    "web scraping"
+   ],
+   "fp": "0efc18d2213fcebd",
+   "first_seen": "2027-01-01T14:55:27.990106+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40891388",
+   "title": "Commission-Based SaaS Sales Partner",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/saas/Commission-Based-SaaS-Sales-Partner-40891388",
+   "published": "2026-12-31T14:53:36+00:00",
+   "tags": [
+    "Internet Marketing",
+    "Sales",
+    "Google Adwords",
+    "Marketing",
+    "Sales Management",
+    "SaaS",
+    "AI Chatbot",
+    "AI App Development"
+   ],
+   "budget": "600-1500 INR",
+   "bids": 2,
+   "score": 9,
+   "category": "Chatbots & voice",
+   "matched": [
+    "chatbot",
+    "hubspot",
+    "whatsapp"
+   ],
+   "fp": "33c8af6220ceadc0",
+   "first_seen": "2027-01-01T14:55:27.990106+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40891818",
+   "title": "Balas Chat WhatsApp Toko Online",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/customer-service/Balas-Chat-WhatsApp-Toko-Online",
+   "published": "2027-01-01T02:42:20+00:00",
+   "tags": [
+    "Data Processing",
+    "Data Entry",
+    "Excel",
+    "Sales",
+    "Customer Support",
+    "Web Search",
+    "Product Management",
+    "Customer Service"
+   ],
+   "budget": "8-15 USD /hr",
+   "bids": 1,
+   "score": 6,
+   "category": "Chatbots & voice",
+   "matched": [
+    "customer support",
+    "whatsapp"
+   ],
+   "fp": "42a05f05777bed74",
+   "first_seen": "2027-01-01T14:55:27.990106+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40891635",
+   "title": "Telegram Customer Support Bot",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/chatbot/Telegram-Customer-Support-Bot",
+   "published": "2026-12-31T20:23:09+00:00",
+   "tags": [
+    "PHP",
+    "Java",
+    "Customer Support",
+    "C# Programming",
+    "Software Architecture",
+    "Chatbot",
+    "Telegram API",
+    "Chatbot Development"
+   ],
+   "budget": "250-750 USD",
+   "bids": 200,
+   "score": 8,
+   "category": "Chatbots & voice",
+   "matched": [
+    "chatbot",
+    "customer support"
+   ],
+   "fp": "0582df850ef75637",
+   "first_seen": "2027-01-01T14:55:27.990106+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40891502",
+   "title": "Restore a disabled WhatsApp Business number after a rejected review",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/customer-support/Restore-disabled-WhatsApp-Business",
+   "published": "2026-12-31T16:56:32+00:00",
+   "tags": [
+    "Customer Support",
+    "Technical Support",
+    "Facebook API",
+    "Social Media Management",
+    "Account Management"
+   ],
+   "budget": "100-200 USD",
+   "bids": 17,
+   "score": 6,
+   "category": "Chatbots & voice",
+   "matched": [
+    "customer support",
+    "whatsapp"
+   ],
+   "fp": "58115dcee9b2e9ba",
+   "first_seen": "2027-01-01T14:55:27.990106+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40891465",
+   "title": "Social Media Growth and WhatsApp Automation",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/social-media-management/Social-Media-Growth-WhatsApp-Automation",
+   "published": "2026-12-31T16:24:41+00:00",
+   "tags": [
+    "Internet Marketing",
+    "Twitter",
+    "Facebook Marketing",
+    "Branding",
+    "Social Media Marketing",
+    "Artificial Intelligence",
+    "Digital Marketing",
+    "Social Media Management",
+    "Content Creation"
+   ],
+   "budget": "1500-12500 INR",
+   "bids": 63,
+   "score": 9,
+   "category": "Chatbots & voice",
+   "matched": [
+    "automation",
+    "whatsapp"
+   ],
+   "fp": "50c029160f164838",
+   "first_seen": "2027-01-01T14:55:27.990106+00:00"
+  },
+  {
+   "source": "We Work Remotely",
+   "source_id": "https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer",
+   "title": "Lead Forward Deployed Engineer",
+   "company": "Bounteous",
+   "url": "https://weworkremotely.com/remote-jobs/bounteous-lead-forward-deployed-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "published": "2026-12-03T10:20:08+00:00",
+   "tags": [],
+   "score": 7,
+   "category": "AI agents & LLM",
+   "matched": [
+    "agentic",
+    "claude"
+   ],
+   "fp": "2bf2ebd31fc43945",
+   "first_seen": "2027-01-01T14:55:27.990106+00:00"
+  },
   {
    "source": "Freelancer.com",
    "source_id": "40891362",
@@ -3303,6 +3688,14 @@
    "dup_cross": 74,
    "low_score": 214,
    "new": 17
+  },
+  {
+   "at": "2027-01-01T14:55:27.990106+00:00",
+   "raw": 355,
+   "dup_id": 53,
+   "dup_cross": 72,
+   "low_score": 216,
+   "new": 14
   }
  ]
 }
