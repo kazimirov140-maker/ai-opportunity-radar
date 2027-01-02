@@ -1,6 +1,498 @@
 {
- "updated": "2027-01-01T14:55:27.990106+00:00",
+ "updated": "2027-01-02T13:38:19.138706+00:00",
  "items": [
+  {
+   "source": "Freelancer.com",
+   "source_id": "40892644",
+   "title": "Build AI Automation Workflow Templates",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-automation/Build-Automation-Workflow-Templates",
+   "published": "2027-01-01T19:34:43+00:00",
+   "tags": [
+    "PHP",
+    "Website Design",
+    "SEO",
+    "WordPress",
+    "HTML",
+    "AI Chatbot",
+    "AI Development",
+    "AI Automation"
+   ],
+   "budget": "30-250 USD",
+   "bids": 298,
+   "score": 23,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "chatbot",
+    "claude",
+    "gpt",
+    "mcp",
+    "n8n"
+   ],
+   "fp": "62dedf47a48e0f03",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40893453",
+   "title": "Custom AI Chatbot for Website",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-chatbot/Custom-Chatbot-for-Website",
+   "published": "2027-01-02T12:24:10+00:00",
+   "tags": [
+    "PHP",
+    "Website Design",
+    "Graphic Design",
+    "Software Architecture",
+    "Artificial Intelligence",
+    "Web Development",
+    "AI Chatbot",
+    "AI Development",
+    "AI Integration",
+    "AI Automation"
+   ],
+   "budget": "12500-37500 INR",
+   "bids": 102,
+   "score": 9,
+   "category": "Chatbots & voice",
+   "matched": [
+    "automation",
+    "chatbot"
+   ],
+   "fp": "0db52146a97bdb61",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40893304",
+   "title": "Create 3 Video Reels for Facebook in Seedance",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-video-editing/Create-Video-Reels-for-Facebook-40893304",
+   "published": "2027-01-02T10:11:54+00:00",
+   "tags": [
+    "Video Services",
+    "Animation",
+    "After Effects",
+    "Video Production",
+    "Video Editing",
+    "AI Content Creation",
+    "AI Design",
+    "AI Automation",
+    "AI Video Editing",
+    "AI Workflow Automation"
+   ],
+   "budget": "10-30 USD",
+   "bids": 45,
+   "score": 6,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "workflow automation"
+   ],
+   "fp": "c08c07729e43f811",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40892411",
+   "title": "Automotive Import & B2B Brokerage Website with API Integrations (Netherlands / EU)",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/web-development/Automotive-Import-Brokerage-Website-with",
+   "published": "2027-01-01T16:02:46+00:00",
+   "tags": [
+    "PHP",
+    "Website Design",
+    "Automotive",
+    "MySQL",
+    "HTML",
+    "Web Development",
+    "Full Stack Development",
+    "API Integration"
+   ],
+   "budget": "250-750 EUR",
+   "bids": 357,
+   "score": 6,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "hubspot",
+    "whatsapp"
+   ],
+   "fp": "c90cf4a125096d14",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40892489",
+   "title": "Create AI FILM AND COMMERICAL PLATFORM",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/python/Create-FILM-AND-COMMERICAL-PLATFORM",
+   "published": "2027-01-01T17:18:59+00:00",
+   "tags": [
+    "Python",
+    "Cloud Computing",
+    "Machine Learning (ML)",
+    "Full Stack Development",
+    "Video Processing",
+    "API Development",
+    "AI Model Development",
+    "AI Video",
+    "AI App Development",
+    "AI Workflow Automation"
+   ],
+   "budget": "700-3500 USD",
+   "bids": 155,
+   "score": 12,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "claude",
+    "openai",
+    "workflow automation"
+   ],
+   "fp": "8119b78b8c5409f0",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40892387",
+   "title": "Create AI Film-making website -- 3",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/python/Create-Film-making-website-40892387",
+   "published": "2027-01-01T15:36:45+00:00",
+   "tags": [
+    "Python",
+    "Cloud Computing",
+    "Machine Learning (ML)",
+    "Full Stack Development",
+    "Video Processing",
+    "API Development",
+    "AI Model Development",
+    "AI Video",
+    "AI App Development",
+    "AI Workflow Automation"
+   ],
+   "budget": "750-3500 EUR",
+   "bids": 180,
+   "score": 16,
+   "category": "AI agents & LLM",
+   "matched": [
+    "automation",
+    "claude",
+    "mcp",
+    "openai",
+    "workflow automation"
+   ],
+   "fp": "77cca2d0dbaf88aa",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40893482",
+   "title": "Admin WhatsApp Chat Support",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/customer-service/Admin-WhatsApp-Chat-Support",
+   "published": "2027-01-02T12:54:37+00:00",
+   "tags": [
+    "Customer Support",
+    "Virtual Assistant",
+    "Customer Service",
+    "Social Media Management",
+    "Customer Retention",
+    "Customer Experience"
+   ],
+   "budget": "250-750 USD",
+   "bids": 9,
+   "score": 6,
+   "category": "Chatbots & voice",
+   "matched": [
+    "customer support",
+    "whatsapp"
+   ],
+   "fp": "01fa231dcec35aed",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40892861",
+   "title": "Soporte WhatsApp para Clientes",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/customer-service/Soporte-WhatsApp-para-Clientes-40892861",
+   "published": "2027-01-02T01:48:03+00:00",
+   "tags": [
+    "Customer Support",
+    "Content Writing",
+    "Customer Service",
+    "Time Management",
+    "Email Handling",
+    "Social Media Management",
+    "Writing",
+    "Customer Experience"
+   ],
+   "budget": "15-25 USD /hr",
+   "bids": 48,
+   "score": 6,
+   "category": "Chatbots & voice",
+   "matched": [
+    "customer support",
+    "whatsapp"
+   ],
+   "fp": "cc79542a0976f498",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40892809",
+   "title": "Admin Balas Chat WhatsApp",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/customer-service/Admin-Balas-Chat-WhatsApp-40892809",
+   "published": "2027-01-02T00:23:13+00:00",
+   "tags": [
+    "Customer Support",
+    "Virtual Assistant",
+    "Customer Service",
+    "Time Management",
+    "Email Handling",
+    "Social Media Management",
+    "Customer Experience",
+    "Conflict Resolution"
+   ],
+   "budget": "750-1500 USD",
+   "bids": 17,
+   "score": 6,
+   "category": "Chatbots & voice",
+   "matched": [
+    "customer support",
+    "whatsapp"
+   ],
+   "fp": "f0b960f9e917f742",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40892621",
+   "title": "Atención de Consultas por WhatsApp",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/customer-service/Atenci-Consultas-por-WhatsApp",
+   "published": "2027-01-01T19:14:45+00:00",
+   "tags": [
+    "Sales",
+    "Customer Support",
+    "Customer Service",
+    "Sales Management",
+    "Customer Retention",
+    "Customer Experience",
+    "Customer Strategy",
+    "Customer Success"
+   ],
+   "budget": "8-15 USD /hr",
+   "bids": 45,
+   "score": 6,
+   "category": "Chatbots & voice",
+   "matched": [
+    "customer support",
+    "whatsapp"
+   ],
+   "fp": "45f1609016cedcdd",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40892501",
+   "title": "Build StoryHero Personalised Book Platform",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-hw-sw/Build-StoryHero-Personalised-Book",
+   "published": "2027-01-01T17:33:16+00:00",
+   "tags": [
+    "Photoshop",
+    "Illustrator",
+    "Illustration",
+    "Caricature & Cartoons",
+    "Web Development",
+    "AI (Artificial Intelligence) HW/SW",
+    "Next.js",
+    "AI Image Generation"
+   ],
+   "budget": "250-750 USD",
+   "bids": 149,
+   "score": 6,
+   "category": "AI agents & LLM",
+   "matched": [
+    "openai",
+    "whatsapp"
+   ],
+   "fp": "63944e1e6a2aba45",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40892400",
+   "title": "Balas Chat WhatsApp Pelanggan",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/content-writing/Balas-Chat-WhatsApp-Pelanggan",
+   "published": "2027-01-01T16:51:16+00:00",
+   "tags": [
+    "Sales",
+    "Customer Support",
+    "Content Writing",
+    "Social Media Marketing",
+    "Customer Service",
+    "Sales Promotion",
+    "Social Media Management",
+    "Sales Management"
+   ],
+   "budget": "15-25 USD /hr",
+   "bids": 19,
+   "score": 6,
+   "category": "Chatbots & voice",
+   "matched": [
+    "customer support",
+    "whatsapp"
+   ],
+   "fp": "6d970ab3a15c386b",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40893416",
+   "title": "Internal Process Automation - 02/01/2027 06:51 EST",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/agile-development/Internal-Process-Automation-EST",
+   "published": "2027-01-02T11:52:47+00:00",
+   "tags": [
+    "Business Analysis",
+    "Agile Development",
+    "Software Development",
+    "App Design",
+    "Process Automation",
+    "Automation",
+    "App Development",
+    "API Development",
+    "API Integration",
+    "Workflow Automation"
+   ],
+   "budget": "15-25 USD /hr",
+   "bids": 126,
+   "score": 8,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "workflow automation"
+   ],
+   "fp": "1010155ddec5b5ff",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40893183",
+   "title": "Multi-Brand Outreach & Automation Manager",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/automation/Multi-Brand-Outreach-Automation-Manager",
+   "published": "2027-01-02T07:59:43+00:00",
+   "tags": [
+    "Project Management",
+    "Marketing",
+    "Email Marketing",
+    "Social Media Management",
+    "Account Management",
+    "Automation",
+    "Business Development",
+    "Workflow Automation"
+   ],
+   "budget": "30-250 USD",
+   "bids": 62,
+   "score": 8,
+   "category": "Workflow automation",
+   "matched": [
+    "automation",
+    "workflow automation"
+   ],
+   "fp": "77048d3da2ac6d09",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "Freelancer.com",
+   "source_id": "40890235",
+   "title": "AI-Driven Ethical Hacking Research",
+   "company": "",
+   "url": "https://www.freelancer.com/projects/ai-development/Driven-Ethical-Hacking-Research",
+   "published": "2027-01-02T06:40:35+00:00",
+   "tags": [
+    "Computer Security",
+    "Statistics",
+    "Medical",
+    "Mathematics",
+    "Automation",
+    "AI Rendering",
+    "AI Model Development",
+    "AI Development",
+    "AI Integration",
+    "AI Ethics"
+   ],
+   "budget": "750-1250 INR /hr",
+   "bids": 14,
+   "score": 9,
+   "category": "AI agents & LLM",
+   "matched": [
+    "ai agents",
+    "automation",
+    "prompt"
+   ],
+   "fp": "eec68b1bdd116fb3",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "We Work Remotely",
+   "source_id": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect",
+   "title": "Senior Independent AI Engineer / Architect",
+   "company": "A.Team",
+   "url": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "published": "2024-06-16T18:08:52+00:00",
+   "tags": [],
+   "score": 8,
+   "category": "Chatbots & voice",
+   "matched": [
+    "chatbot",
+    "llm"
+   ],
+   "fp": "3a8658a2eddd77e9",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "We Work Remotely",
+   "source_id": "https://weworkremotely.com/remote-jobs/mercury-senior-analytics-engineer-marketing",
+   "title": "Senior Analytics Engineer - Marketing",
+   "company": "Mercury",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-analytics-engineer-marketing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "published": "2026-12-04T06:02:22+00:00",
+   "tags": [],
+   "score": 11,
+   "category": "AI agents & LLM",
+   "matched": [
+    "agentic",
+    "ai agents",
+    "automation"
+   ],
+   "fp": "b6349bfbc7388d0e",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
+  {
+   "source": "We Work Remotely",
+   "source_id": "https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps",
+   "title": "Senior Software Engineer II, Agentic Apps",
+   "company": "Kit",
+   "url": "https://weworkremotely.com/remote-jobs/kit-senior-software-engineer-ii-agentic-apps?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "published": "2026-12-03T16:20:33+00:00",
+   "tags": [],
+   "score": 6,
+   "category": "AI agents & LLM",
+   "matched": [
+    "agentic"
+   ],
+   "fp": "926cd6df30f3e542",
+   "first_seen": "2027-01-02T13:38:19.138706+00:00"
+  },
   {
    "source": "Freelancer.com",
    "source_id": "40892347",
@@ -3696,6 +4188,14 @@
    "dup_cross": 72,
    "low_score": 216,
    "new": 14
+  },
+  {
+   "at": "2027-01-02T13:38:19.138706+00:00",
+   "raw": 353,
+   "dup_id": 48,
+   "dup_cross": 66,
+   "low_score": 221,
+   "new": 18
   }
  ]
 }
